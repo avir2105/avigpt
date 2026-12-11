@@ -2,7 +2,7 @@
 
 Personal Q&A LLM about **Avinashsingh Rajput** — QLoRA fine-tune, **4-bit** serve, **RAG**, **safety**, and **versioned evals** — built and measured on a **free Google Colab T4 (~15 GB)** and demoed over **ngrok**.
 
-**Walkthrough clip:** [`docs/media/walkthrough.mp4`](docs/media/walkthrough.mp4) — captioned clip of the real chat UI plus the measured results below. It is *not* a live session: the Colab/ngrok backend was off. A live-demo script is in [docs/DEMO.md](docs/DEMO.md).  
+**Walkthrough clip:** [`docs/media/walkthrough.mp4`](docs/media/walkthrough.mp4) — animated explainer (~62 s) of the pipeline and the measured results below, built from this repo's data and reports. It is *not* a live session: the Colab/ngrok backend was off. A live-demo script is in [docs/DEMO.md](docs/DEMO.md).  
 **Model:** [avi2135/avigpt2](https://huggingface.co/avi2135/avigpt2) · **Card:** [docs/MODEL_CARD.md](docs/MODEL_CARD.md)  
 **Plan:** [docs/ANTHROPIC_ROADMAP.md](docs/ANTHROPIC_ROADMAP.md)
 
