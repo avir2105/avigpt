@@ -2,9 +2,13 @@
 
 Personal Q&A LLM about **Avinashsingh Rajput** — QLoRA fine-tune, **4-bit** serve, **RAG**, **safety**, and **versioned evals** — built and measured on a **free Google Colab T4 (~15 GB)** and demoed over **ngrok**.
 
-**Demo video:** _add link after recording — see [docs/DEMO.md](docs/DEMO.md)_  
+**Walkthrough clip:** [`docs/media/walkthrough.mp4`](docs/media/walkthrough.mp4) — captioned clip of the real chat UI plus the measured results below. It is *not* a live session: the Colab/ngrok backend was off. A live-demo script is in [docs/DEMO.md](docs/DEMO.md).  
 **Model:** [avi2135/avigpt2](https://huggingface.co/avi2135/avigpt2) · **Card:** [docs/MODEL_CARD.md](docs/MODEL_CARD.md)  
 **Plan:** [docs/ANTHROPIC_ROADMAP.md](docs/ANTHROPIC_ROADMAP.md)
+
+<p align="center"><img src="docs/media/ui.jpg" alt="AVIGPT chat client: API base field, RAG toggle, New chat, message box with Send and Verify" width="760"></p>
+
+**Stack:** Llama-2-7B-chat · PEFT / QLoRA (NF4, 4-bit) · Transformers · FastAPI + Uvicorn (SSE streaming) · TF-IDF retrieval · ngrok · vanilla HTML/JS client. Data: 539 training, 80 eval and 25 red-team examples (`data/*.jsonl`).
 
 ---
 
@@ -49,6 +53,8 @@ Full tables: [reports/LEADERBOARD.md](reports/LEADERBOARD.md) · [week2](reports
 ---
 
 ## Quick demo (Colab T4 + local UI)
+
+The backend lives in a Colab runtime, so there is no always-on public URL; start your own with the steps below.
 
 1. Open [`notebooks/serve_ngrok.ipynb`](notebooks/serve_ngrok.ipynb) → Runtime **GPU (T4)** → Run all.
 2. Copy the ngrok `https://…` URL.
